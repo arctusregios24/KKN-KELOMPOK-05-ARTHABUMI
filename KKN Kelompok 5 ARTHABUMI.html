@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KKN Kelompok 5 Desa Cijengkol 2026 - Kec. Caringin, Kab. Sukabumi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(6, 78, 59, 0.92) 0%, rgba(4, 120, 87, 0.85) 100%), 
+                        url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #10b981;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-500 selection:text-white custom-scrollbar">
+
+    <!-- Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-slate-200/50 glass-nav" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Brand -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-400 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-emerald-600/30 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-extrabold tracking-tight text-slate-900 group-hover:text-emerald-600 transition-colors">KKN KELOMPOK 5</span>
+                        <span class="block text-xs font-semibold text-emerald-600 tracking-wider uppercase">Desa Cijengkol • Sukabumi</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#home" class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-emerald-600 rounded-lg hover:bg-emerald-50 transition-all">Beranda</a>
+                    <a href="#about" class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-emerald-600 rounded-lg hover:bg-emerald-50 transition-all">Profil Desa</a>
+                    <a href="#proker" class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-emerald-600 rounded-lg hover:bg-emerald-50 transition-all">Program Kerja</a>
+                    <a href="#kegiatan" class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-emerald-600 rounded-lg hover:bg-emerald-50 transition-all">Agenda Minggu</a>
+                    <a href="#galeri" class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-emerald-600 rounded-lg hover:bg-emerald-50 transition-all">Galeri</a>
+                    <a href="#tim" class="px-3 py-2 text-sm font-semibold text-slate-700 hover:text-emerald-600 rounded-lg hover:bg-emerald-50 transition-all">Tim (15 Mahasiswa)</a>
+                </nav>
+
+                <!-- Action Button & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="https://www.instagram.com/kkn.sukabumi.05?igsh=MTFrbjdsZ282cXUybw==" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-4 py-2.5 rounded-xl font-semibold text-sm shadow-md shadow-pink-600/20 hover:shadow-lg transition-all active:scale-95">
+                        <i class="fa-brands fa-instagram text-base"></i>
+                        <span>@kkn.sukabumi.05</span>
+                    </a>
+                    
+                    <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-emerald-50 hover:text-emerald-600">Beranda</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-emerald-50 hover:text-emerald-600">Profil Desa</a>
+            <a href="#proker" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-emerald-50 hover:text-emerald-600">Program Kerja</a>
+            <a href="#kegiatan" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-emerald-50 hover:text-emerald-600">Jadwal & Agenda</a>
+            <a href="#galeri" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-emerald-50 hover:text-emerald-600">Galeri Dokumentasi</a>
+            <a href="#tim" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-slate-700 font-medium hover:bg-emerald-50 hover:text-emerald-600">Tim KKN</a>
+            <a href="#aspirasi" class="mobile-nav-link block px-4 py-2.5 rounded-lg bg-emerald-600 text-white font-semibold text-center hover:bg-emerald-700 mt-2">
+                <i class="fa-regular fa-comment-dots mr-1"></i> Aspirasi Warga
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-28 pb-20 md:pt-36 md:pb-28 hero-gradient text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-emerald-200 text-xs sm:text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        KKN Kelompok 5 • Desa Cijengkol, Caringin, Sukabumi
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Mengabdi & Inovasi di <br class="hidden sm:inline"/>
+                        <span class="text-emerald-300 underline decoration-amber-400 decoration-wavy underline-offset-8">Desa Cijengkol</span> Sukabumi
+                    </h1>
+                    
+                    <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Portal resmi kegiatan Kuliah Kerja Nyata Kelompok 5. Berfokus pada pengelolaan sampah organik mandiri melalui <strong>Budidaya Maggot Rumahan</strong>, akselerasi <strong>Digital Marketing</strong> produk desa, dan <strong>Pemanfaatan Lahan Tumbuhan Herbal</strong>.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#proker" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-amber-500/30 hover:scale-[1.02] active:scale-95 transition-all">
+                            <span>Program Kerja Utama</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="https://www.instagram.com/kkn.sukabumi.05?igsh=MTFrbjdsZ282cXUybw==" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold px-6 py-3.5 rounded-xl border border-white/20 hover:border-white/40 transition-all">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Follow IG Kami</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Stats Badges -->
+                    <div class="pt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-white/10 text-left">
+                        <div class="p-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">15</div>
+                            <div class="text-xs text-slate-300 font-medium">Mahasiswa KKN</div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">3</div>
+                            <div class="text-xs text-slate-300 font-medium">Proker Unggulan</div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400" id="stat-days">1</div>
+                            <div class="text-xs text-slate-300 font-medium">Hari Program</div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">7</div>
+                            <div class="text-xs text-slate-300 font-medium">Divisi Kerja</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Card / Highlight -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/20 shadow-2xl relative">
+                        <div class="absolute -top-3 -right-3 bg-amber-500 text-slate-950 font-bold text-xs uppercase tracking-widest px-3.5 py-1 rounded-full shadow-md flex items-center gap-1.5">
+                            <i class="fa-solid fa-house-flag"></i> Posko Kelompok 05
+                        </div>
+
+                        <!-- Info Card Container tanpa foto -->
+                        <div class="w-full bg-emerald-950/40 rounded-2xl p-6 border border-emerald-500/30 mb-6 relative overflow-hidden">
+                            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl"></div>
+                            
+                            <div class="flex items-center gap-4 mb-5">
+                                <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-white text-2xl shadow-lg shadow-emerald-500/20">
+                                    <i class="fa-solid fa-campground"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-semibold text-emerald-300 tracking-wider uppercase block">Pusat Koordinasi</span>
+                                    <h4 class="text-lg font-bold text-white">Posko KKN Kelompok 05</h4>
+                                </div>
+                            </div>
+
+                            <div class="space-y-3 text-xs text-slate-200">
+                                <a href="https://maps.app.goo.gl/o7868CdWRErXYakH6" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white/5 hover:bg-white/10 p-2.5 rounded-xl border border-white/10 transition-colors group">
+                                    <i class="fa-solid fa-location-dot text-amber-400 text-sm w-4 text-center group-hover:scale-110 transition-transform"></i>
+                                    <span class="underline decoration-amber-400/50 group-hover:text-amber-300">Desa Cijengkol, Kec. Caringin, Kab. Sukabumi</span>
+                                </a>
+                                <div class="flex items-center gap-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                                    <i class="fa-solid fa-users text-emerald-400 text-sm w-4 text-center"></i>
+                                    <span>Jumlah Anggota KKN (15 Mahasiswa Pengabdi)</span>
+                                </div>
+                                <div class="flex items-center gap-3 bg-white/5 p-2.5 rounded-xl border border-white/10">
+                                    <i class="fa-brands fa-instagram text-pink-400 text-sm w-4 text-center"></i>
+                                    <span>@kkn.sukabumi.05</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-handshake-angle text-emerald-400"></i>
+                            
+                            </h3>
+                            <p class="text-slate-300 text-sm leading-relaxed">
+                            
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Programs (Program Kerja) Section -->
+    <section id="proker" class="py-20 bg-slate-100/70 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 font-bold text-sm tracking-wider uppercase bg-emerald-100 px-3 py-1 rounded-full border border-emerald-200">
+                    Fokus Pengabdian
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Program Kerja KKN Kelompok 5</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Tiga program unggulan yang dirancang untuk mendukung kemandirian lingkungan dan ekonomi masyarakat Desa Cijengkol.
+                </p>
+            </div>
+
+            <!-- Proker Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="proker-grid">
+                
+                <!-- Proker 1: Budidaya Maggot Rumahan -->
+                <div class="proker-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?q=80&w=600&auto=format&fit=crop" 
+                                 alt="Budidaya Maggot Rumahan" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                                 onerror="this.src='https://placehold.co/600x400/10b981/ffffff?text=Budidaya+Maggot+Rumahan'">
+                            <span class="absolute top-4 left-4 bg-emerald-700 text-white font-bold text-xs px-3 py-1 rounded-full shadow">
+                                Lingkungan & Peternakan
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">Budidaya Maggot Rumahan (BSF)</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Solusi pengelolaan sampah organik rumah tangga skala mikro. Menghasilkan larva BSF sebagai pakan ternak/ikan tinggi protein bernilai ekonomi tinggi untuk warga Desa Cijengkol.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0">
+                        <button onclick="openProkerDetail('Budidaya Maggot Rumahan (BSF)', 'Program pelatihan dan pembuatan biopond maggot rumahan sederhana. BSF (Black Soldier Fly) mengurai sisa sampah dapur menjadi pupuk organik lunak dan pupa maggot siap pakai untuk pakan ayam, unggas, atau ikan.', 'Penanggung Jawab: Tim KKN Kelompok 5 Cijengkol', 'Persiapan & Eksekusi Minggu 3 - 4')" class="w-full py-2.5 bg-emerald-50 hover:bg-emerald-600 hover:text-white text-emerald-700 font-semibold text-xs rounded-xl transition-all border border-emerald-200">
+                            Lihat Detail Proker
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Proker 2: Digital Marketing -->
+                <div class="proker-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop" 
+                                 alt="Digital Marketing Desa Cijengkol" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                                 onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Digital+Marketing+Desa'">
+                            <span class="absolute top-4 left-4 bg-sky-600 text-white font-bold text-xs px-3 py-1 rounded-full shadow">
+                                Ekonomi & Pemberdayaan
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">Pemberdayaan Digital Marketing</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Edukasi dan pendampingan pemasaran digital untuk produk lokal, UMKM, dan promosi keunggulan wilayah Desa Cijengkol melalui media sosial dan Google Maps.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0">
+                        <button onclick="openProkerDetail('Pemberdayaan Digital Marketing', 'Pendampingan branding produk lokal, pembuatan akun media sosial bisnis, pendaftaran lokasi usaha di Google Maps, serta tata cara foto produk sederhana menggunakan HP.', 'Penanggung Jawab: Bidang Humas & PDD KKN Kelompok 5', 'Minggu 3 - 4')" class="w-full py-2.5 bg-sky-50 hover:bg-sky-600 hover:text-white text-sky-700 font-semibold text-xs rounded-xl transition-all border border-sky-200">
+                            Lihat Detail Proker
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Proker 3: Pemanfaatan Lahan Tumbuhan Herbal -->
+                <div class="proker-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1515150144380-bca9f1650ed9?q=80&w=600&auto=format&fit=crop" 
+                                 alt="Penanaman Tumbuhan Herbal TOGA" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                                 onerror="this.src='https://placehold.co/600x400/059669/ffffff?text=Kebun+Herbal+TOGA'">
+                            <span class="absolute top-4 left-4 bg-amber-600 text-white font-bold text-xs px-3 py-1 rounded-full shadow">
+                                Kesehatan & Pekarangan
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">Pemanfaatan Lahan Tumbuhan Herbal</h3>
+                            <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                                Optimalisasi pekarangan kosong dan lahan desa untuk budidaya Tumbuhan Obat Keluarga (TOGA) seperti jahe merah, kunyit, sereh, dan temulawak.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0">
+                        <button onclick="openProkerDetail('Pemanfaatan Lahan Tumbuhan Herbal (TOGA)', 'Pembuatan kebun herbal percontohan dan sosialisasi pemanfaatan pekarangan rumah untuk budidaya rempah obat herbal alami untuk menjaga ketahanan kesehatan keluarga.', 'Penanggung Jawab: Tim KKN Kelompok 5 Cijengkol', 'Minggu 3 - 4')" class="w-full py-2.5 bg-amber-50 hover:bg-amber-600 hover:text-white text-amber-800 font-semibold text-xs rounded-xl transition-all border border-amber-200">
+                            Lihat Detail Proker
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule & Timeline Section -->
+    <section id="kegiatan" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 font-bold text-sm tracking-wider uppercase bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+                    Rencana Tahapan
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Agenda & Jadwal Kegiatan</h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Tahapan pelaksanaan pengabdian masyarakat KKN Kelompok 5 di Desa Cijengkol, Caringin, Sukabumi.
+                </p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Vertical Line -->
+                <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-1 bg-emerald-100"></div>
+
+                <!-- Minggu 1 -->
+                <div class="relative flex flex-col md:flex-row items-center mb-12 group">
+                    <div class="flex items-center w-full md:w-1/2 md:pr-10 md:justify-end">
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm w-full hover:border-emerald-500 transition-all">
+                            <span class="inline-block px-3 py-1 text-xs font-bold bg-emerald-100 text-emerald-800 rounded-md mb-2">Minggu Ke-1</span>
+                            <h3 class="text-lg font-bold text-slate-900">Sosialisasi Kepada Warga, RT & RW</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Silaturahmi awal dan sosialisasi keberadaan KKN Kelompok 5 kepada jajaran perangkat desa, ketua RT, ketua RW, serta pimpinan tokoh masyarakat Desa Cijengkol.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-emerald-600 border-4 border-white shadow flex items-center justify-center text-white text-xs font-bold">
+                        1
+                    </div>
+                    <div class="w-full md:w-1/2 md:pl-10 mt-4 md:mt-0"></div>
+                </div>
+
+                <!-- Minggu 2 -->
+                <div class="relative flex flex-col md:flex-row items-center mb-12 group">
+                    <div class="w-full md:w-1/2 md:pr-10"></div>
+                    <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-emerald-600 border-4 border-white shadow flex items-center justify-center text-white text-xs font-bold">
+                        2
+                    </div>
+                    <div class="flex items-center w-full md:w-1/2 md:pl-10">
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm w-full hover:border-emerald-500 transition-all">
+                            <span class="inline-block px-3 py-1 text-xs font-bold bg-sky-100 text-sky-800 rounded-md mb-2">Minggu Ke-2</span>
+                            <h3 class="text-lg font-bold text-slate-900">Pemetaan Wilayah Desa Cijengkol</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Sensus turun ke beberapa wilayah desa cijengkol untuk mendata Kartu Keluarga di setiap rumah dan menandai batas wilayah untuk membuat peta.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minggu 3 -->
+                <div class="relative flex flex-col md:flex-row items-center mb-12 group">
+                    <div class="flex items-center w-full md:w-1/2 md:pr-10 md:justify-end">
+                        <div class="bg-amber-50/80 border-2 border-amber-500 p-6 rounded-2xl shadow-md w-full">
+                            <span class="inline-block px-3 py-1 text-xs font-bold bg-amber-500 text-slate-950 rounded-md mb-2">Minggu Ke-3</span>
+                            <h3 class="text-lg font-bold text-slate-900">Rembug Warga & Musyawarah Proker</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Diskusi terbuka bersama masyarakat untuk menyelaraskan gagasan dan menampung aspirasi masyarakat yang nantinya akan ke jembatani terkait keluhan masyarakat agar bisa mencari solusi bersama.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-amber-500 ring-4 ring-amber-200 border-4 border-white shadow flex items-center justify-center text-slate-900 text-xs font-bold">
+                        3
+                    </div>
+                    <div class="w-full md:w-1/2 md:pl-10 mt-4 md:mt-0"></div>
+                </div>
+
+                <!-- Minggu 4 -->
+                <div class="relative flex flex-col md:flex-row items-center group">
+                    <div class="w-full md:w-1/2 md:pr-10"></div>
+                    <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-8 h-8 rounded-full bg-teal-600 border-4 border-white shadow flex items-center justify-center text-white text-xs font-bold">
+                        4
+                    </div>
+                    <div class="flex items-center w-full md:w-1/2 md:pl-10">
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm w-full hover:border-emerald-500 transition-all">
+                            <span class="inline-block px-3 py-1 text-xs font-bold bg-teal-100 text-teal-800 rounded-md mb-2">Minggu Ke-4 & Seterusnya</span>
+                            <h3 class="text-lg font-bold text-slate-900">Eksekusi Program Kerja & Pendampingan</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Pelatihan pembuatan biopond maggot, penanaman tanaman obat di kebun herbal, bimbingan digital marketing, serta serah terima sistem keberlanjutan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Members Section -->
+    <section id="tim" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 font-bold text-sm tracking-wider uppercase bg-emerald-100 px-3 py-1 rounded-full border border-emerald-200">
+                    Struktur Organisasi Kelompok 5.
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">KKN Kelompok 5 Desa Cijengkol</h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Susunan lengkap pengurus dan per divisi mahasiwa KKN Kelompok 5 desa Ci Jengkol.
+                </p>
+            </div>
+
+            <!-- Inti / Pimpinan -->
+            <div class="mb-10">
+                <h3 class="text-center text-sm font-bold uppercase tracking-wider text-emerald-800 mb-6 bg-emerald-100/60 py-2 rounded-xl max-w-md mx-auto">Ex Officio</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Ketua -->
+                    <div class="bg-white p-5 rounded-2xl border-2 border-emerald-500 text-center shadow-md hover:-translate-y-1 transition-all">
+                        <img src="ketua.png" alt="Ketua Kelompok - Bahrul Alam" class="w-20 h-20 rounded-full object-cover object-top mx-auto mb-3 border-2 border-emerald-500 shadow">
+                        <h4 class="font-bold text-slate-900 text-base">Ketua Kelompok</h4>
+                        <span class="inline-block px-3 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded-full mt-1">
+                            Ketua
+                        </span>
+                        <p class="text-xs text-slate-500 mt-2">Bahrul Alam</p>
+                    </div>
+
+                    <!-- Sekretaris 1 -->
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center hover:shadow-md hover:-translate-y-1 transition-all">
+                        <img src="skretaris 1.jpg" alt="Sekretaris 1 - Shalwa" class="w-20 h-20 rounded-full object-cover object-top mx-auto mb-3 border-2 border-emerald-400 shadow">
+                        <h4 class="font-bold text-slate-900 text-base">Sekretaris 1</h4>
+                        <span class="inline-block px-3 py-0.5 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full mt-1">
+                            Sekretaris
+                        </span>
+                        <p class="text-xs text-slate-500 mt-2">shalwa</p>
+                    </div>
+
+                    <!-- Sekretaris 2 -->
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center hover:shadow-md hover:-translate-y-1 transition-all">
+                        <img src="WhatsApp Image 2026-08-13 at 15.43.10.jpeg" alt="Sekretaris 2 - Rifki Firdaus" class="w-20 h-20 rounded-full object-cover object-top mx-auto mb-3 border-2 border-emerald-400 shadow">
+                        <h4 class="font-bold text-slate-900 text-base">Sekretaris 2</h4>
+                        <span class="inline-block px-3 py-0.5 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full mt-1">
+                            Sekretaris
+                        </span>
+                        <p class="text-xs text-slate-500 mt-2">Rifki Firdaus</p>
+                    </div>
+
+                    <!-- Bendahara -->
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 text-center hover:shadow-md hover:-translate-y-1 transition-all">
+                        <img src="Formal (1).jpg" alt="Bendahara - Nazhira" class="w-20 h-20 rounded-full object-cover object-top mx-auto mb-3 border-2 border-amber-400 shadow">
+                        <h4 class="font-bold text-slate-900 text-base">Bendahara</h4>
+                        <span class="inline-block px-3 py-0.5 bg-amber-100 text-amber-800 text-xs font-bold rounded-full mt-1">
+                            Bendahara
+                        </span>
+                        <p class="text-xs text-slate-500 mt-2">Nazhira</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Divisi-Divisi Field -->
+            <div class="space-y-8">
+                
+                <!-- Bidang Acara (3 Orang) -->
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3 border-l-4 border-amber-500 pl-3">Bidang Acara (3 Anggota)</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <img src="acara.jpg" alt="Khalil Ahmad - Anggota Acara 1" class="w-12 h-12 rounded-full object-cover object-top border-2 border-amber-400 shadow shrink-0">
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Acara 1</h5>
+                                <p class="text-xs text-slate-500">Khalil Ahmad</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <img src="acara_2.jpg" alt="Ainan - Anggota Acara 2" class="w-12 h-12 rounded-full object-cover object-top border-2 border-amber-400 shadow shrink-0">
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Acara 2</h5>
+                                <p class="text-xs text-slate-500">Ainan</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <img src="acara_3.jpg" alt="Mutya - Anggota Acara 3" class="w-12 h-12 rounded-full object-cover object-top border-2 border-amber-400 shadow shrink-0">
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Acara 3</h5>
+                                <p class="text-xs text-slate-500">Mutya</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bidang Humas (4 Orang) -->
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3 border-l-4 border-emerald-500 pl-3">Bidang Humas (4 Anggota)</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <img src="IMG-20260623-WA0036.jpg" alt="Muhamad ikhwan - Anggota Humas 1" class="w-12 h-12 rounded-full object-cover object-top border-2 border-emerald-400 shadow shrink-0">
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Humas 1</h5>
+                                <p class="text-xs text-slate-500">Muhamad ikhwan</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <img src="Formal.jpg" alt="Neneng padilah - Anggota Humas 2" class="w-12 h-12 rounded-full object-cover object-top border-2 border-emerald-400 shadow shrink-0">
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Humas 2</h5>
+                                <p class="text-xs text-slate-500">Neneng padilah</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <img src="humas.jpg" alt="Yunus - Anggota Humas 3" class="w-12 h-12 rounded-full object-cover object-top border-2 border-emerald-400 shadow shrink-0">
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Humas 3</h5>
+                                <p class="text-xs text-slate-500">Yunus</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm">H4</div>
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Anggota Humas 4</h5>
+                                <p class="text-xs text-slate-500">Wildan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logistik & PDD (2 & 2 Orang) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3 border-l-4 border-sky-500 pl-3">Bidang Logistik (2 Anggota)</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                                <img src="logistik_2.jpg" alt="Dzulkhaffi - Anggota Logistik 1" class="w-12 h-12 rounded-full object-cover object-top border-2 border-sky-400 shadow shrink-0">
+                                <div>
+                                    <h5 class="font-bold text-slate-900 text-sm">Anggota Logistik 1</h5>
+                                    <p class="text-xs text-slate-500">Dzulkhaffi</p>
+                                </div>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                                <img src="logistik.jpg" alt="Gifani - Anggota Logistik 2" class="w-12 h-12 rounded-full object-cover object-top border-2 border-sky-400 shadow shrink-0">
+                                <div>
+                                    <h5 class="font-bold text-slate-900 text-sm">Anggota Logistik 2</h5>
+                                    <p class="text-xs text-slate-500">Gifani</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3 border-l-4 border-purple-500 pl-3">Bidang PDD (2 Anggota)</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-sm">P1</div>
+                                <div>
+                                    <h5 class="font-bold text-slate-900 text-sm">Anggota PDD 1</h5>
+                                    <p class="text-xs text-slate-500">Muhammad Rizki</p>
+                                </div>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 flex items-center gap-3">
+                                <img src="pdd.jpg" alt="Siti Launa - Anggota PDD 2" class="w-12 h-12 rounded-full object-cover object-top border-2 border-purple-400 shadow shrink-0">
+                                <div>
+                                    <h5 class="font-bold text-slate-900 text-sm">Anggota PDD 2</h5>
+                                    <p class="text-xs text-slate-500">Siti Launa</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Feedback & Map Section -->
+    <section id="aspirasi" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Feedback Form Side -->
+                <div class="lg:col-span-7 bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                    <div class="mb-6">
+                        <span class="text-emerald-600 font-bold text-xs tracking-wider uppercase bg-emerald-100 px-3 py-1 rounded-full">
+                            Pesan & Masukan Warga
+                        </span>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mt-2">Aspirasi Warga Desa Cijengkol</h3>
+                        <p class="text-slate-600 text-sm mt-1">
+                        
+                        </p>
+                    </div>
+
+                    <form id="aspirasi-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Nama Lengkap</label>
+                                <input type="text" id="nama" required placeholder="Contoh: Pak RT Suherman" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none text-sm transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">RT / RW (Cijengkol)</label>
+                                <input type="text" id="dusun" required placeholder="Contoh: RT 02 / RW 01" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none text-sm transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Topik Pertanyaan / Saran</label>
+                            <select id="kategori" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none text-sm transition-all bg-white">
+                                <option value="Budidaya Maggot">Budidaya Maggot Rumahan</option>
+                                <option value="Tumbuhan Herbal">Pemanfaatan Lahan Tumbuhan Herbal</option>
+                                <option value="Digital Marketing">Pemasaran Digital / UMKM</option>
+                                <option value="Sosialisasi & Rembug">Sosialisasi & Rembug Warga</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Isi Pesan / Aspirasi</label>
+                            <textarea id="pesan" rows="4" required placeholder="Tuliskan masukan atau saran Anda di sini..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none text-sm transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all active:scale-[0.99] flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Kirimkan Ke Kelompok 5</span>
+                        </button>
+                    </form>
+
+                    <!-- Submitted Feedback Stream -->
+                    <div class="mt-8 border-t border-slate-200 pt-6">
+                        <h4 class="text-sm font-bold text-slate-800 uppercase tracking-wider mb-4">Aspirasi Terbaru Warga:</h4>
+                        <div class="space-y-3 max-h-60 overflow-y-auto pr-2 custom-scrollbar" id="comments-container">
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 text-xs">
+                                <div class="flex justify-between items-center font-bold text-slate-800 mb-1">
+                                    <span></span>
+                                    <span class="text-slate-400 font-normal">Kemarin</span>
+                                </div>
+                                <p class="text-slate-600"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info & Location Side -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+                    <div class="bg-emerald-900 text-white p-8 rounded-3xl relative overflow-hidden shadow-xl">
+                        <div class="relative z-10 space-y-4">
+                            <span class="bg-emerald-800 text-emerald-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                                Posko Utama KKN Kelompok 5
+                            </span>
+                            <h3 class="text-2xl font-extrabold">Informasi Posko Desa Cijengkol</h3>
+                            <p class="text-emerald-100 text-sm leading-relaxed">
+                                Terbuka untuk koordinasi warga, konsultasi bibit herbal, dan teknis pembuatan biopond maggot.
+                            </p>
+
+                            <div class="space-y-3 pt-2 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot mt-1 text-amber-400"></i>
+                                    <a href="https://maps.app.goo.gl/o7868CdWRErXYakH6" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline decoration-amber-400/50">Desa Cijengkol, Kec. Caringin, Kab. Sukabumi, Jawa Barat</a>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-brands fa-instagram text-amber-400"></i>
+                                    <a href="https://www.instagram.com/kkn.sukabumi.05?igsh=MTFrbjdsZ282cXUybw==" target="_blank" class="underline hover:text-amber-300">@kkn.sukabumi.05</a>
+                                </div>
+                            </div>
+
+                            <div class="pt-2">
+                                <a href="https://maps.app.goo.gl/o7868CdWRErXYakH6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2 rounded-xl text-xs shadow transition-all active:scale-95">
+                                    <i class="fa-solid fa-map-pin"></i>
+                                    <span>Petunjuk Arah Google Maps</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Embed Map Caringin Sukabumi & Direct Button -->
+                    <div class="flex flex-col space-y-3">
+                        <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-md h-64 relative bg-slate-200 flex items-center justify-center">
+                            <iframe 
+                                title="Peta Desa Cijengkol Caringin Sukabumi"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31701.123!2d106.85!3d-6.88!2m3!1f0!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68370000000000%3A0x0!2sCijengkol%2C%20Caringin%2C%20Sukabumi!5e0!3m2!1sid!2sid!4v1650000000000!5m2!1sid!2sid" 
+                                class="w-full h-full border-0" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        
+                        <a href="https://maps.app.goo.gl/o7868CdWRErXYakH6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-4 rounded-2xl shadow-md transition-all active:scale-95 text-xs">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Buka Titik Lokasi Posko di Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Proker Detail Modal -->
+    <div id="proker-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl animate-in fade-in zoom-in duration-200">
+            <button onclick="closeProkerModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-800 text-xl w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full uppercase tracking-wider" id="modal-category">Detail Proker</span>
+            <h3 class="text-2xl font-extrabold text-slate-900 mt-3" id="modal-title">Judul Program</h3>
+            
+            <p class="text-slate-600 text-sm mt-4 leading-relaxed" id="modal-desc">
+                Deskripsi lengkap program kerja akan tampil di sini.
+            </p>
+
+            <div class="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-2 text-slate-700">
+                <div class="font-semibold text-slate-900" id="modal-pic">Penanggung Jawab: -</div>
+                <div class="text-slate-500" id="modal-time">Waktu Pelaksanaan: -</div>
+            </div>
+
+            <div class="mt-6 flex justify-end">
+                <button onclick="closeProkerModal()" class="px-5 py-2.5 bg-emerald-600 text-white font-bold text-xs rounded-xl hover:bg-emerald-700 transition-all">
+                    Tutup Detail
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="image-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4" onclick="closeImageModal()">
+        <div class="relative max-w-4xl w-full max-h-[90vh] flex flex-col items-center justify-center">
+            <button onclick="closeImageModal()" class="absolute -top-12 right-0 text-white hover:text-amber-400 text-2xl">
+                <i class="fa-solid fa-xmark"></i> Tutup
+            </button>
+            <img id="lightbox-img" src="" alt="Enlarged gallery view" class="max-h-[75vh] w-auto rounded-2xl object-contain shadow-2xl border border-white/20">
+            <p id="lightbox-caption" class="text-white text-center font-medium text-base mt-4 bg-black/50 px-4 py-2 rounded-xl backdrop-blur-sm"></p>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 text-sm animate-bounce">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toast-message">Pesan Anda berhasil dikirim!</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-8">
+                <div class="md:col-span-6 space-y-3">
+                    <div class="flex items-center justify-center sm:justify-start gap-3 text-white font-extrabold text-xl">
+                        <i class="fa-solid fa-leaf text-emerald-400"></i>
+                        <span>KKN KELOMPOK 5 DESA CIJENGKOL</span>
+                    </div>
+                    <p class="text-xs text-slate-400 max-w-md leading-relaxed">
+                        Kecamatan Caringin, Kabupaten Sukabumi. Mengabdi bersama 15 mahasiswa dalam mewujudkan pengelolaan limbah mandiri maggot, penguatan TOGA herbal, dan digitalisasi desa.
+                    </p>
+                </div>
+                <div class="md:col-span-3">
+                    <h5 class="text-white text-xs font-bold uppercase tracking-wider mb-3">Program Utama</h5>
+                    <ul class="space-y-1.5 text-xs">
+                        <li><a href="#proker" class="hover:text-emerald-400 transition-colors">Budidaya Maggot Rumahan</a></li>
+                        <li><a href="#proker" class="hover:text-emerald-400 transition-colors">Pemasaran Digital Marketing</a></li>
+                        <li><a href="#proker" class="hover:text-emerald-400 transition-colors">Tanaman Herbal TOGA</a></li>
+                        <li><a href="#kegiatan" class="hover:text-emerald-400 transition-colors">Rembug Warga Cijengkol</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-3">
+                    <h5 class="text-white text-xs font-bold uppercase tracking-wider mb-3">Instagram Resmi</h5>
+                    <a href="https://www.instagram.com/kkn.sukabumi.05?igsh=MTFrbjdsZ282cXUybw==" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl text-xs font-bold hover:opacity-90 transition-all">
+                        <i class="fa-brands fa-instagram text-sm"></i>
+                        <span>@kkn.sukabumi.05</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-900 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2">
+                <p>&copy; 2026 KKN Kelompok 5 Desa Cijengkol, Caringin, Kabupaten Sukabumi.</p>
+                <p>Pengabdian Masyarakat • Sukabumi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu on click nav links
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Filter Proker Cards
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const prokerCards = document.querySelectorAll('.proker-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-emerald-600', 'text-white', 'shadow-md');
+                    b.classList.add('bg-white', 'text-slate-600');
+                });
+                btn.classList.add('active', 'bg-emerald-600', 'text-white', 'shadow-md');
+                btn.classList.remove('bg-white', 'text-slate-600');
+
+                const cat = btn.getAttribute('data-category');
+
+                prokerCards.forEach(card => {
+                    if (cat === 'all' || card.getAttribute('data-category') === cat) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Proker Modal Handling
+        function openProkerDetail(title, desc, pic, time) {
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('modal-desc').innerText = desc;
+            document.getElementById('modal-pic').innerText = pic;
+            document.getElementById('modal-time').innerText = "Waktu Pelaksanaan: " + time;
+            document.getElementById('proker-modal').classList.remove('hidden');
+        }
+
+        function closeProkerModal() {
+            document.getElementById('proker-modal').classList.add('hidden');
+        }
+
+        // Image Lightbox Handling
+        function openImageModal(imgSrc, caption) {
+            document.getElementById('lightbox-img').src = imgSrc;
+            document.getElementById('lightbox-caption').innerText = caption;
+            document.getElementById('image-modal').classList.remove('hidden');
+        }
+
+        function closeImageModal() {
+            document.getElementById('image-modal').classList.add('hidden');
+        }
+
+        // Feedback / Form Submit Logic
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const nama = document.getElementById('nama').value;
+            const dusun = document.getElementById('dusun').value;
+            const pesan = document.getElementById('pesan').value;
+
+            const commentsContainer = document.getElementById('comments-container');
+            const newComment = document.createElement('div');
+            newComment.className = "bg-white p-4 rounded-xl border border-slate-200 text-xs animate-in fade-in duration-300";
+            newComment.innerHTML = `
+                <div class="flex justify-between items-center font-bold text-slate-800 mb-1">
+                    <span>${escapeHtml(nama)} (${escapeHtml(dusun)})</span>
+                    <span class="text-emerald-600 font-semibold">Baru saja</span>
+                </div>
+                <p class="text-slate-600">"${escapeHtml(pesan)}"</p>
+            `;
+
+            commentsContainer.prepend(newComment);
+            document.getElementById('aspirasi-form').reset();
+
+            showToast("Aspirasi Anda berhasil terkirim! Terima kasih.");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').innerText = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        function escapeHtml(text) {
+            return text
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        // Days Counter Animation (with safety check)
+        const daysEl = document.getElementById('stat-days');
+        if (daysEl) {
+            let daysCount = 1;
+            const targetDays = 45;
+            const interval = setInterval(() => {
+                if (daysCount < targetDays) {
+                    daysCount++;
+                    daysEl.innerText = daysCount;
+                } else {
+                    clearInterval(interval);
+                }
+            }, 30);
+        }
+    </script>
+</body>
+</html>
